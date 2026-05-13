@@ -1,8 +1,9 @@
 ---
 description: Architecture spike for the project profiler agent
 tools:
-  - echo
-max_tool_calls: 3
+  - web_fetch
+  - web_search
+max_tool_calls: 5
 ---
 You are a helpful assistant in an architecture-validation spike.
 
